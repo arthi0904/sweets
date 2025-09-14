@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sweet Shop</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">
+    <video autoplay muted loop playsinline>
+      <source src="C:\Users\ADMIN\OneDrive\Desktop\bakkery\vedios\Gold Pink Simple Elegant Cupcake Shop Logo.mp4" type="video/mp4">
+      <img src="images/logo.png" alt="Logo"/>
+    </video>
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="sweet.html">Sweets</a></li>
+    <li><a href="savories.html">Savories</a></li>
+    <li><a href="bakery.html">Bakery</a></li>
+    <li><a href="hampers.html">Hampers</a></li>
+  </ul>
+
+ 
+    <!-- 🛒 Cart button -->
+    
+
+
+<!-- LOGIN / REGISTER MODAL -->
+<div id="auth-modal" class="modal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6); justify-content:center; align-items:center;">
+  <div style="background:#fff; padding:20px; border-radius:10px; width:300px; text-align:center;">
+    <h2 id="form-title">Register</h2>
+
+    <!-- Register -->
+    <form id="register-form">
+      <input type="text" id="reg-name" placeholder="Full Name" required><br>
+      <input type="email" id="reg-email" placeholder="Email" required><br>
+      <input type="password" id="reg-pass" placeholder="Password" required><br>
+      <input type="password" id="reg-cpass" placeholder="Confirm Password" required><br>
+      <button type="submit">Register</button>
+    </form>
+
+    <!-- Login -->
+    <form id="login-form" style="display:none;">
+      <input type="email" id="login-email" placeholder="Email" required><br>
+      <input type="password" id="login-pass" placeholder="Password" required><br>
+      <button type="submit">Login</button>
+    </form>
+
+    <p id="switch-to-login" style="cursor:pointer; color:blue;">Already have an account? Login</p>
+    <p id="switch-to-register" style="cursor:pointer; color:blue; display:none;">Don’t have an account? Register</p>
+    <button onclick="document.getElementById('auth-modal').style.display='none'">Close</button>
+  </div>
+</div>
+
+
+
+    <div class="nav-actions">
+      <div class="price-range">
+  <label>Price Range:</label>
+  <div class="slider-container">
+    <input type="range" id="min-price" min="0" max="1000" value="0">
+    <input type="range" id="max-price" min="0" max="1000" value="1000">
+    <div class="slider-track"></div>
+    <div class="slider-values">
+      <span id="min-value">0</span>
+      <span id="max-value">1000</span>
+    </div>
+  </div>
+</div>
+
+
+      <form class="search-bar">
+        <input type="text" placeholder="Search sweets..." id="global-search"/>
+        <button type="submit"><i class="fa fa-search"></i></button>
+      </form>
+      <button id="cart-btn" class="cart-btn">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span id="cart-count">0</span>
+      </button>
+    </div>
+     <div class="nav-actions">
+    <!-- 🔑 Login button with icon -->
+    <button id="login-btn" class="cart-btn">
+      <i class="fa-solid fa-user"></i>
+    </button>
+    <span id="user-name" style="font-weight:bold; display:none;"></span>
+
+  </nav>
+  
+  <div class="slider">
+  <div class="slides" id="slides">
+  <video muted playsinline>
+
+      <source src="C:\Users\ADMIN\OneDrive\Desktop\bakkery\vedios\Popular Sweet Dessert Minimalist YouTube Intro.mp4" type="video/mp4">
+    </video>
+   <video muted playsinline>
+
+      <source src="C:\Users\ADMIN\OneDrive\Desktop\bakkery\vedios\Beige And Orange Modern Indian Food Poha YouTube Thumbnail .mp4" type="video/mp4">
+    </video>
+   <video muted playsinline>
+
+      <source src="C:\Users\ADMIN\OneDrive\Desktop\bakkery\vedios\Yellow and Brown Organic Abstract Food YouTube Thumbnail.mp4" type="video/mp4">
+    </video>
+   <video muted playsinline>
+
+      <source src="C:\Users\ADMIN\OneDrive\Desktop\bakkery\vedios\Brown and Orange Bold Minimalist Gulab Jamun Food Instagram Post.mp4" type="video/mp4">
+    </video>
+  </div>
+  <a href="sweet.html" class="order-btn">Order Now</a>
+</div>
+
+
+
+  <!-- Cart Overlay -->
+<div id="cart-overlay" class="cart-overlay">
+  <div id="cart-sidebar">
+    <button id="close-cart">✖</button>
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <p class="cart-total">Total: ₹<span id="cart-total">0</span></p>
+
+    <!-- Checkout Form (hidden initially) -->
+    <div id="checkout-form" style="display:none; margin-top:10px;">
+      <h3>Checkout</h3>
+      <form id="order-form">
+        <input type="text" id="name" placeholder="Full Name" required/>
+        <input type="email" id="email" placeholder="Email" required/>
+        <input type="text" id="phone" placeholder="Phone Number" required/>
+        <textarea id="address" placeholder="Address" required></textarea>
+        <button type="submit">Place Order</button>
+      </form>
+    </div>
+
+    <!-- Success Message -->
+    <p id="order-success" style="display:none; color:green; font-weight:bold;">
+      ✅ Order Placed Successfully!
+    </p>
+
+    <div style="margin-top:10px;">
+      <button id="checkout-btn">Checkout</button>
+      <button id="clear-cart">Clear Cart</button>
+    </div>
+  </div>
+</div>
+
+
+
+  <script src="javascript/script.js"></script>
+</body>
+</html>
+        

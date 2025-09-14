@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sweet Shop</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">
+      <a href="index.html">
+        <video autoplay muted loop playsinline>
+          <source src="C:\Users\ADMIN\OneDrive\Desktop\bakkery\vedios\Gold Pink Simple Elegant Cupcake Shop Logo.mp4" type="video/mp4">
+          <img src="images/logo.png" alt="Logo"/>
+        </video>
+      </a>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="sweet.html">Sweets</a></li>
+      <li><a href="savories.html">Savories</a></li>
+      <li><a href="bakery.html">Bakery</a></li>
+      <li><a href="hampers.html">Hampers</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <div class="price-range">
+        <label>Price Range:</label>
+        <div class="slider-container">
+          <input type="range" id="min-price" min="0" max="1000" value="0">
+          <input type="range" id="max-price" min="0" max="1000" value="1000">
+          <div class="slider-track"></div>
+          <div class="slider-values">
+            <span id="min-value">0</span>
+            <span id="max-value">1000</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="search-bar">
+        <input type="text" placeholder="Search sweets..." id="global-search"/>
+        <button type="submit"><i class="fa fa-search"></i></button>
+      </form>
+      <button id="cart-btn" class="cart-btn">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span id="cart-count">0</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- SWEETS PRODUCT GRID -->
+  <section class="products">
+    <!-- (Your sweets products already here, unchanged) -->
+  </section>
+
+  <!-- HAMPERS PRODUCT GRID -->
+  <section class="products">
+    <h2 style="text-align:center; margin:30px 0;">🎁 Sweet Hampers</h2>
+
+    <div class="product-card">
+      <img src="C:\Users\ADMIN\OneDrive\Desktop\bakkery\images\images (15).jpeg" alt="Festival Hamper">
+      <h4>Festival Hamper</h4>
+      <div class="stock-price">
+        <span class="stock">In Stock</span>
+        <span class="price">₹850</span>
+      </div>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="C:\Users\ADMIN\OneDrive\Desktop\bakkery\images\91MeJ6dIRoL._UF894,1000_QL80_.jpg" alt="Mini Hamper">
+      <h4>Mini Hamper</h4>
+      <div class="stock-price">
+        <span class="stock">In Stock</span>
+        <span class="price">₹550</span>
+      </div>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="C:\Users\ADMIN\OneDrive\Desktop\bakkery\images\HIGHRESLuxuryHamper-Square.webp" alt="Family Pack Hamper">
+      <h4>Family Pack Hamper</h4>
+      <div class="stock-price">
+        <span class="stock">In Stock</span>
+        <span class="price">₹950</span>
+      </div>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+  </section>
+<section class="products">
+    <h2 style="text-align:center; margin:30px 0;">🥨 Savories Hampers</h2>
+
+    <div class="product-card">
+      <img src="c:\Users\ADMIN\Downloads\CMC4928-BAS_big.webp" alt="Crispy Mix Hamper">
+      <h4>Crispy Mix Hamper</h4>
+      <div class="stock-price">
+        <span class="stock">In Stock</span>
+        <span class="price">₹650</span>
+      </div>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="c:\Users\ADMIN\Downloads\p-savoury-munchies-gift-hamper-188136-m.webp" alt="Spicy Delight Hamper">
+      <h4>Spicy Delight Hamper</h4>
+      <div class="stock-price">
+        <span class="stock">In Stock</span>
+        <span class="price">₹750</span>
+      </div>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="c:\Users\ADMIN\Downloads\Gift-Hamper_480x480.webp" alt="Traditional Namkeen Hamper">
+      <h4>Traditional Namkeen Hamper</h4>
+      <div class="stock-price">
+        <span class="stock">In Stock</span>
+        <span class="price">₹850</span>
+      </div>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+  </section>
+  <section class="products">
+    <h2 style="text-align:center; margin:30px 0;">🍞 Bakery Hampers</h2>
+
+    <div class="product-card">
+      <img src="images/images (16).jpeg" alt="Classic Bread Hamper">
+      <h4>Classic Bread Hamper</h4>
+      <div class="stock-price">
+        <span class="stock">In Stock</span>
+        <span class="price">₹700</span>
+      </div>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="C:\Users\ADMIN\OneDrive\Desktop\bakkery\images\image-MQUEAC-1705606560.jpg" alt="Pastry & Cake Hamper">
+      <h4>Pastry & Cake Hamper</h4>
+      <div class="stock-price">
+        <span class="stock">In Stock</span>
+        <span class="price">₹950</span>
+      </div>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="C:\Users\ADMIN\OneDrive\Desktop\bakkery\images\63520bdb2497cc7b0b2a3aa4-hamper-gift-basket-includes-american.jpg" alt="Cookies & Muffins Hamper">
+      <h4>Cookies & Muffins Hamper</h4>
+      <div class="stock-price">
+        <span class="stock">In Stock</span>
+        <span class="price">₹800</span>
+      </div>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+  </section>
+  <!-- CART OVERLAY -->
+  <div id="cart-overlay" class="cart-overlay">
+    <div id="cart-sidebar">
+      <button id="close-cart">✖</button>
+      <h2>Your Cart</h2>
+      <div id="cart-items"></div>
+      <p class="cart-total">Total: ₹<span id="cart-total">0</span></p>
+
+      <!-- Checkout Form -->
+      <div id="checkout-form" style="display:none; margin-top:10px;">
+        <h3>Checkout</h3>
+        <form id="order-form">
+          <input type="text" id="name" placeholder="Full Name" required/>
+          <input type="email" id="email" placeholder="Email" required/>
+          <input type="text" id="phone" placeholder="Phone Number" required/>
+          <textarea id="address" placeholder="Address" required></textarea>
+          <button type="submit">Place Order</button>
+        </form>
+      </div>
+
+      <!-- Success Message -->
+      <p id="order-success" style="display:none; color:green; font-weight:bold;">
+        ✅ Order Placed Successfully!
+      </p>
+
+      <div style="margin-top:10px;">
+        <button id="checkout-btn">Checkout</button>
+        <button id="clear-cart">Clear Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <h3>🍬 Sweet Shop</h3>
+        <p>Delicious sweets, savories & bakery items made fresh daily.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="sweet.html">Sweets</a></li>
+          <li><a href="savories.html">Savories</a></li>
+          <li><a href="bakery.html">Bakery</a></li>
+          <li><a href="hampers.html">Hampers</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>📍 123 Sweet Street, Chennai</p>
+        <p>📞 +91 98765 43210</p>
+        <p>✉️ info@sweetshop.com</p>
+      </div>
+
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Sweet Shop. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="javascript/script.js"></script>
+</body>
+</html>
